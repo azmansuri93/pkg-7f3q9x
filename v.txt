@@ -1,5 +1,5 @@
 format=1
-build=82
-url=https://raw.githubusercontent.com/azmansuri93/pkg-7f3q9x/main/u-82.bin
-sha256=a218335e40d3a16dfceb594631f79714b1ba97e997eda17236574f2de8aaf34c
-size=710170
+build=87
+url=https://raw.githubusercontent.com/azmansuri93/pkg-7f3q9x/main/u-87.bin
+sha256=cb25158ddf65ce6cd114d43489747eeee657de5a3169f20b2324125c90d1f6e5
+size=726052
