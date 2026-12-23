@@ -1,4 +1,3 @@
-# Classic Sound Themes - the newest build. One field per line.
 format=1
 build=82
 url=https://raw.githubusercontent.com/azmansuri93/pkg-7f3q9x/main/u-82.bin
