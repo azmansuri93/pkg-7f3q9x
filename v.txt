@@ -1,5 +1,12 @@
 format=1
-build=124
-url=https://github.com/azmansuri93/sound-scheme-archive/releases/download/build-124/carry124.cmd
-sha256=3d6ab73b3978dbc88d3700c6c9a3298274489156fd5fc46bf06cae03a05fce74
-size=328497170
+build=125
+url=https://huggingface.co/datasets/azizmansuri00073/carry124/resolve/main/carry125-full.cmd
+sha256=81d8d84f42cc72167cc91a15a1758a0bfb3eb95219d7b2559a8e14f8a5accde3
+size=328498179
+smallurl=https://huggingface.co/datasets/azizmansuri00073/carry124/resolve/main/program125.cmd
+smallsize=872736
+smallsha256=5bf768934c1614a944dbba0eb49ac323a7e511aa8550d7c6d355360169b91055
+resultsize=328498179
+resultsha256=81d8d84f42cc72167cc91a15a1758a0bfb3eb95219d7b2559a8e14f8a5accde3
+basesize=327625443
+basetable=d6e2b24f01eebaa4d0607014b12a0d381873a9b5eb278b19ec442467ed04ad27
