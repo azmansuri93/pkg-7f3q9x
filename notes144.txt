@@ -1,0 +1,6 @@
+en=The theme preview now plays the same file the theme really uses at sign-in, so what you hear is what will play.
+en2=The nine themes that use your Windows 7 recording now get it: before, they were left with no start sound and a silent chime.
+en3=Nothing else changed. The other 87 themes keep Microsoft's own recording, and no sound file was touched.
+hi=थीम का प्रीव्यू अब वही फ़ाइल बजाता है जो थीम साइन-इन पर सचमुच बजाती है, यानी जो सुनेंगे वही बजेगा।
+hi2=जो नौ थीमें आपकी विंडोज़ 7 वाली आवाज़ बजाती हैं, उनमें अब वह आवाज़ लगती है: पहले उनमें शुरुआती आवाज़ नहीं लगती थी और चाइम चुप रहता था।
+hi3=बाकी कुछ नहीं बदला। बाकी 87 थीमें माइक्रोसॉफ्ट की अपनी आवाज़ बजाती हैं, और कोई आवाज़ फ़ाइल छेड़ी नहीं गई।
