@@ -1,0 +1,6 @@
+en=An update can no longer hang at the last megabyte: the file now comes in 8 MB pieces, and if the connection stalls the app says so and carries on from where it stopped.
+en2=The Eerie Autumn and Windows Throwback themes now use Microsoft's own sounds for their startup and their default beep, the ones you passed.
+en3=And the wrong figure that stopped build 137 from installing through the app is fixed.
+hi=अब अपडेट आखिरी मेगाबाइट पर अटकेगा नहीं: फाइल आठ-आठ मेगाबाइट के टुकड़ों में आएगी, और अगर कनेक्शन रुके तो ऐप बता देगा और वहीं से आगे बढ़ जाएगा।
+hi2=ईरी ऑटम और विंडोज़ थ्रोबैक में अब माइक्रोसॉफ्ट की अपनी आवाज़ें लगी हैं, स्टार्टअप और बीप दोनों में, वही जो तूने पास की थीं।
+hi3=और वो गलत आंकड़ा भी ठीक हो गया जिसकी वजह से एक सौ सैंतीस ऐप से नहीं लग रहा था।
