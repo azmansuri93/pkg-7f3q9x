@@ -1,0 +1,6 @@
+en=Three themes, Windows 3.1, Windows 95 and Windows NT 4.0, were being treated as if they had no startup sound of their own, so they played your Windows 7 recording. They now play their own.
+en2=87 themes play Microsoft's own recording. The 9 that Microsoft never made one for play your Windows 7 recording.
+en3=Nothing else changed: no sound file was touched, and the preview still plays the file the theme really uses.
+hi=तीन थीमें, विंडोज़ 3.1, विंडोज़ 95 और विंडोज़ NT 4.0, ऐसी मानी जा रही थीं जैसे उनकी अपनी शुरुआती आवाज़ न हो, इसलिए वे आपकी विंडोज़ 7 वाली आवाज़ बजाती थीं। अब वे अपनी आवाज़ बजाती हैं।
+hi2=87 थीमें माइक्रोसॉफ्ट की अपनी आवाज़ बजाती हैं। जिन 9 के लिए माइक्रोसॉफ्ट ने कोई आवाज़ नहीं बनाई, वे आपकी विंडोज़ 7 वाली आवाज़ बजाती हैं।
+hi3=बाकी कुछ नहीं बदला: कोई आवाज़ फ़ाइल छेड़ी नहीं गई, और प्रीव्यू अब भी वही फ़ाइल बजाता है जो थीम सचमुच इस्तेमाल करती है।
