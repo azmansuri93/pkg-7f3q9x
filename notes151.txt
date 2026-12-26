@@ -1,0 +1,6 @@
+en=Press 8 also clears the sound theme names out of the Control Panel list, including names an older version left there.
+en2=Only names this tool made are taken out. Windows' own names, like Windows 7 and Windows Default, are never touched.
+en3=If the theme shown as in use is one of this tool's, it goes back to Windows Default.
+hi=8 दबाने पर कंट्रोल पैनल की आवाज़-थीम सूची से भी इस टूल के नाम हट जाते हैं, उन नामों समेत जो किसी पुराने संस्करण ने वहाँ छोड़े थे।
+hi2=सिर्फ़ इस टूल के बनाए नाम हटाए जाते हैं। विंडोज़ के अपने नाम, जैसे Windows 7 और Windows Default, कभी नहीं छेड़े जाते।
+hi3=अगर इस्तेमाल में दिख रही थीम इस टूल की है, तो वह Windows Default पर वापस आ जाती है।
