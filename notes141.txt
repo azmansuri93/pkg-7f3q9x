@@ -1,0 +1,6 @@
+en=This update gives every theme its own startup sound, in its own folder. 55 themes play a recording of their own.
+en2=The other 41 play your Windows 7 recording, in their own folder: the 37 that have no startup sound of their own, plus Vista, Windows 8.1, Windows 10, and Windows 7 itself.
+en3=Nothing is deleted, and no theme plays a recording that lives in another theme's folder.
+hi=इस अपडेट में हर थीम की अपनी शुरुआती आवाज़ है, अपने ही फ़ोल्डर में। 55 थीम अपनी ही आवाज़ बजाती हैं।
+hi2=बाकी 41 थीमें आपकी विंडोज़ 7 वाली आवाज़ बजाती हैं, अपने ही फ़ोल्डर में: वे 37 जिनकी अपनी शुरुआती आवाज़ नहीं है, और Vista, Windows 8.1, Windows 10, और खुद Windows 7।
+hi3=कुछ भी मिटाया नहीं गया, और कोई थीम किसी दूसरी थीम के फ़ोल्डर की आवाज़ नहीं बजाती।
