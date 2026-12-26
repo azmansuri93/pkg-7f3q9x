@@ -1,0 +1,6 @@
+en=While an update downloads, the program now says how far it has got at every five per cent, in words, so you can tell it is moving without pressing anything.
+en2=Press N still tells you the exact megabytes.
+en3=Nothing else changed: no sound, no theme, no setting.
+hi=अपडेट डाउनलोड होते समय अब प्रोग्राम हर पाँच प्रतिशत पर बताता है कि कितना हो गया, शब्दों में, ताकि आप बिना कोई कुंजी दबाए जान सकें कि वह चल रहा है।
+hi2=N दबाने पर अब भी सही मेगाबाइट बताए जाते हैं।
+hi3=बाकी कुछ नहीं बदला: कोई आवाज़ नहीं, कोई थीम नहीं, कोई सेटिंग नहीं।
