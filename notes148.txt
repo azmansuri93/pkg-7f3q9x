@@ -1,0 +1,6 @@
+en=The sound at sign-in now points at the same recording as the sound at start, so a PC started after a shut down sounds the same as one started after a restart.
+en2=Every theme still plays its own recording: 87 Microsoft's own, 5 the new chime, 4 your Windows 7 recording.
+en3=Nothing else changed: no sound file was touched, and the download still speaks at every five per cent.
+hi=अब साइन-इन की आवाज़ वही रिकॉर्डिंग है जो शुरू होने की आवाज़ है, इसलिए बंद करके चालू करने पर भी वही आवाज़ आती है जो रीस्टार्ट पर।
+hi2=हर थीम अब भी अपनी ही आवाज़ बजाती है: 87 माइक्रोसॉफ्ट की अपनी, 5 नई बनाई आवाज़, 4 आपकी विंडोज़ 7 वाली।
+hi3=बाकी कुछ नहीं बदला: कोई आवाज़ फ़ाइल छेड़ी नहीं गई, और डाउनलोड अब भी हर पाँच प्रतिशत पर बोलता है।
