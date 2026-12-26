@@ -1,0 +1,8 @@
+en=The install now tells Windows to wait up to sixteen seconds for the shutdown sound, so a long one finishes instead of being cut after five.
+en2=Sixteen seconds covers the longest shutdown recording in the pack, fourteen seconds, with room for the sound to start.
+en3=Remove puts that Windows setting back to exactly what it was before.
+en4=Nothing else changed.
+hi=अब इंस्टॉल विंडोज़ से कहता है कि बंद होने की आवाज़ के लिए सोलह सेकंड तक रुके, ताकि लंबी आवाज़ पाँच सेकंड पर कटने के बजाय पूरी बजे।
+hi2=सोलह सेकंड पैक की सबसे लंबी बंद होने की आवाज़, चौदह सेकंड, के लिए पूरा है, और आवाज़ शुरू होने की जगह भी बचती है।
+hi3=हटाने पर वह विंडोज़ सेटिंग वैसी ही कर दी जाती है जैसी पहले थी।
+hi4=बाकी कुछ नहीं बदला।
