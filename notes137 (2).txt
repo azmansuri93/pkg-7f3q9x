@@ -1,0 +1,6 @@
+en=A new option, F, does a full clean. It clears the other themes' leftover settings, removes their folders, and puts the sound service back.
+en2=After an update, the app now says whether it took the small update or the full file.
+en3=And it now reads out what is new, like this, in Hindi and English.
+hi=नया विकल्प F पूरी सफाई करता है। पुरानी थीमों के बचे हुए मान हटाता है, उनके फोल्डर मिटाता है, और साउंड सर्विस दोबारा लगाता है।
+hi2=अपडेट के बाद ऐप अब बता देता है कि छोटा अपडेट लिया या पूरी फाइल।
+hi3=और अब वो बता देता है कि नया क्या है, इसी तरह, हिंदी और अंग्रेज़ी में।
