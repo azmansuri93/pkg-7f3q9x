@@ -1,0 +1,6 @@
+en=Press 8 now removes everything this tool put on the PC, in one step, and asks once.
+en2=Your own sounds are put back first, then every theme, every sound file it made, every setting and every folder of its own are deleted. Only this file stays on the stick.
+en3=If Windows will not let it read your sound settings, the sound files stay so nothing goes silent, and it tells you that.
+hi=अब 8 दबाने पर इस टूल की हर चीज़ एक ही बार में हट जाती है, और यह एक बार पूछता है।
+hi2=पहले आपकी अपनी आवाज़ें वापस लगाई जाती हैं, फिर हर थीम, उसकी बनाई हर आवाज़ की फ़ाइल, हर सेटिंग और उसका हर फ़ोल्डर हटा दिया जाता है। स्टिक पर सिर्फ़ यह फ़ाइल रहती है।
+hi3=अगर विंडोज़ आपकी आवाज़ की सेटिंग्स पढ़ने नहीं देता, तो आवाज़ की फ़ाइलें वहीं रहती हैं ताकि कोई आवाज़ चुप न हो जाए, और यह आपको बता देता है।
