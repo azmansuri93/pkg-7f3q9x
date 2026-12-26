@@ -1,0 +1,10 @@
+en=Every theme now plays a startup sound of its own, from that theme's own folder.
+en2=87 themes play Microsoft's recording for that theme.
+en3=5 themes play a new chime made for the themes Microsoft left without one: Glass, Pearl, Tinker, the Windows NT 4.0 Resource Kit theme, and Windows Throwback.
+en4=4 themes play your Windows 7 recording: Windows 7, Vista, Windows 8.1 and Windows 10.
+en5=Nothing is deleted, and no theme plays a sound from another theme's folder.
+hi=अब हर थीम अपनी शुरुआती आवाज़ बजाती है, उसी थीम के अपने फ़ोल्डर से।
+hi2=87 थीमें माइक्रोसॉफ्ट की उस थीम के लिए बनाई आवाज़ बजाती हैं।
+hi3=5 थीमें नई बनाई आवाज़ बजाती हैं, उन थीमों के लिए जिनके लिए माइक्रोसॉफ्ट ने कोई आवाज़ नहीं बनाई: ग्लास, पर्ल, टिंकर, विंडोज़ NT 4.0 रिसोर्स किट थीम, और विंडोज़ थ्रोबैक।
+hi4=4 थीमें आपकी विंडोज़ 7 वाली आवाज़ बजाती हैं: विंडोज़ 7, विस्टा, विंडोज़ 8.1 और विंडोज़ 10।
+hi5=कुछ भी मिटाया नहीं गया, और कोई थीम किसी दूसरी थीम के फ़ोल्डर की आवाज़ नहीं बजाती।
