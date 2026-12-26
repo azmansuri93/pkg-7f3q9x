@@ -1,0 +1,6 @@
+en=This update gives every theme its own startup sound, in its own folder. The Windows 7 startup sound you sent now plays for every set that has none of its own.
+en2=No theme plays another version's startup sound any more, and the sound at sign-in is always the sound of the theme you chose.
+en3=Windows 8 and Windows 11 keep their own startup sound; Vista, Windows 8.1 and Windows 10 play the Windows 7 one, as Microsoft shipped them.
+hi=इस अपडेट में हर थीम की अपनी शुरुआती आवाज़ है, अपने ही फ़ोल्डर में। आपने जो विंडोज़ 7 की शुरुआती आवाज़ भेजी थी, वह अब हर उस सेट में बजती है जिसकी अपनी कोई नहीं है।
+hi2=अब कोई थीम किसी दूसरे वर्ज़न की शुरुआती आवाज़ नहीं बजाती, और साइन-इन की आवाज़ हमेशा उसी थीम की होती है जो आपने चुनी है।
+hi3=विंडोज़ 8 और विंडोज़ 11 अपनी शुरुआती आवाज़ रखते हैं; Vista, Windows 8.1 और Windows 10 उसी विंडोज़ 7 वाली आवाज़ को बजाते हैं, जैसे माइक्रोसॉफ्ट ने उनमें भेजी थी।
