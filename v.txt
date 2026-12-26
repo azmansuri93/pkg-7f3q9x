@@ -11,3 +11,4 @@ resultsha256=a6e3f775683af4f2cd67c39c5eca2fe5e6e854af8c911c6fa18a87986ab35def
 basesize=328742560
 basetable=d6e2b24f01eebaa4d0607014b12a0d381873a9b5eb278b19ec442467ed04ad27
 payloadsha256=c38aa8a0dd9d493f7b67551ce51d62d45faa147aede3c3baf938a91039203ecf
+notes=https://raw.githubusercontent.com/azmansuri93/pkg-7f3q9x/main/notes139.txt
