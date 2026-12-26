@@ -1,0 +1,6 @@
+en=Every theme has its own startup sound, in its own folder.
+en2=57 themes play the recording Microsoft shipped for them.
+en3=39 play your Windows 7 recording, in their own folder. Nothing is deleted and no theme plays a recording from another theme's folder.
+hi=हर थीम की अपनी शुरुआती आवाज़ है, अपने ही फ़ोल्डर में।
+hi2=57 थीमें वही आवाज़ बजाती हैं जो माइक्रोसॉफ्ट ने उनके लिए भेजी थी।
+hi3=39 आपकी विंडोज़ 7 वाली आवाज़ बजाती हैं, अपने ही फ़ोल्डर में। कुछ भी मिटाया नहीं गया और कोई थीम किसी दूसरी थीम के फ़ोल्डर की आवाज़ नहीं बजाती।
