@@ -1,0 +1,6 @@
+en=The app now opens about a second faster, every time, because it no longer reads all of its own sound files to find its program.
+en2=Nothing else changed: the sounds, the sets and the remove all work exactly as they did in 151.
+en3=This build needs to be put on by hand once, because the way the app looks for updates has changed.
+hi=अब ऐप हर बार लगभग एक सेकंड जल्दी खुलता है, क्योंकि वह अपनी आवाज़ों की सारी फ़ाइलें पढ़कर अपना प्रोग्राम नहीं ढूँढता।
+hi2=बाकी कुछ नहीं बदला: आवाज़ें, सेट और हटाने का तरीका वैसे ही काम करते हैं जैसे 151 में थे।
+hi3=यह बिल्ड एक बार हाथ से लगाना होगा, क्योंकि ऐप अब अपडेट किस तरह ढूँढता है वह बदल गया है।
